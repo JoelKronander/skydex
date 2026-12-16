@@ -105,7 +105,7 @@ reproduce:
     (LP 368-128 and PSF references LP-731-58, G-227-22, G-258-33), 2MASS, AllWISE, HST/FGS 11944,
     HST/NICMOS 9485, and TESS (14 sectors).
 credit:
-  observed_by: "ESA Gaia mission (DR4); CARMENES Consortium (DR1); NASA/ESA/CSA JWST NIRCam (GO 8826, PI C. Beichman); 2MASS; WISE; HST; TESS"
+  observed_by: "ESA Gaia mission (DR4); CARMENES Consortium (DR1); NASA/ESA/CSA JWST NIRCam (GO 8826, PI K. D. Lawson); 2MASS; WISE; HST; TESS"
   measured_by: "ESA DPAC (Gaia DR4); CARMENES DR1 (Ribas et al. 2023); AI-assisted archival joint analysis by Joel Kronander (unreviewed)"
 ---
 
